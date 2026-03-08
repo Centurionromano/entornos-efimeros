@@ -1,0 +1,12 @@
+{
+  "name": "app-entornos-efimeros",
+  "version": "1.0.0",
+  "description": "Aplicación de prueba para despliegue en Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
